@@ -30,7 +30,7 @@ export default function ForgePage() {
   }, [])
 
   return (
-    <main className="min-h-screen overflow-hidden bg-background text-foreground">
+    <main className="min-h-screen overflow-x-clip bg-background text-foreground">
       <IntroAnimation onDone={handleIntroDone} />
       <MobileNav />
 

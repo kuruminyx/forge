@@ -30,7 +30,7 @@ export function RevealOnScroll({ children, className, delay = 0, direction = "up
         setVisible(true)
         observer.unobserve(entry.target)
       },
-      { rootMargin: "0px 0px -10%", threshold: 0.08 },
+      { rootMargin: "0px 0px -10% 0px", threshold: 0.01 },
     )
 
     observer.observe(element)
